@@ -1,0 +1,171 @@
+@media (max-width: 1024px) {
+  .container,
+  .features-section,
+  .hero-section {
+    flex-direction: column;
+    gap: 40px;
+    padding: 30px 20px;
+  }
+
+  .features-right {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .babysitter-grid {
+    grid-template-columns: 1fr;
+    padding: 50px 20px;
+  }
+
+  .ser {
+    grid-template-columns: 1fr;
+  }
+
+  .info {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 20px;
+  }
+
+  .image-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: -70px;
+  }
+
+  .image-row img {
+    width: 90%;
+    height: auto;
+  }
+
+  .services h1,
+  .features-left h1,
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .background h1 {
+    font-size: 50px;
+  }
+
+  .background h4 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header,
+  .header1 {
+    flex-direction: column;
+    padding: 10px 20px;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+  }
+
+  .quote-button .quote-btn {
+    padding: 12px 20px;
+    font-size: 16px;
+  }
+
+  .features-section {
+    gap: 30px;
+  }
+
+  .hero-image img {
+    width: 100%;
+  }
+
+  .left h2 {
+    font-size: 30px;
+  }
+
+  .phone-box {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .right {
+    padding: 20px;
+  }
+
+  .form label {
+    font-size: 18px;
+  }
+
+  .form button {
+    padding: 15px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .features-right {
+    grid-template-columns: 1fr;
+  }
+
+  .ser {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .info-item {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .babysitter-card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .babysitter-card img {
+    margin-bottom: 15px;
+  }
+
+  .logo-container h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .background h1 {
+    font-size: 36px;
+  }
+
+  .background h4 {
+    font-size: 16px;
+  }
+
+  .features-left p,
+  .hero-text p,
+  .desc {
+    font-size: 14px;
+  }
+
+  .learn-more {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
